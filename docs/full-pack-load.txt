@@ -1,0 +1,4 @@
+﻿[3012月2026 16:36:53.987] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "create-deep-sea-fix.jar" [locator: {mods folder locator at D:\大肥鱼の工作空间\Minecraft模组开发\工作过程文件\test_game_full\mods}, reader: mod manifest]
+		Create Deep Seas Fix 1.0.0 (create_deep_sea_fix)
+[3012月2026 16:37:30.201] [modloading-worker-0/INFO] [com.hyeep.createdeepseafix.CreateDeepSeaFix/]: [create-deep-sea-fix] loaded 1.0.0; floater cluster/water-scan optimizations active
+[3012月2026 16:38:24.664] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Hy0214 joined the game

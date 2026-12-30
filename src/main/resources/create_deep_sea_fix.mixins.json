@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hyeep.createdeepseafix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FloaterBlockEntityMixin",
+    "BlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

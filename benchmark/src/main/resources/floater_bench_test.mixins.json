@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hyeep.floaterbench.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CompartmentTrackerMixin",
+    "SablePhysicsHelperMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

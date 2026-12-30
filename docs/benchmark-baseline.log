@@ -1,0 +1,16 @@
+﻿[3012月2026 16:25:58.292] [modloading-worker-0/INFO] [com.hyeep.floaterbench.FloaterBenchTestMod/]: [floater-bench] test harness constructed; enabled=true
+[3012月2026 16:25:58.292] [modloading-worker-0/INFO] [com.hyeep.floaterbench.FloaterBenchTestMod/]: [floater-bench] client side present
+[3012月2026 16:26:13.596] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] setup starting; player=Hy0214
+[3012月2026 16:26:15.599] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] phase0 complete (chunk force-loaded, player moved)
+[3012月2026 16:26:15.805] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] built tank and 100-floater raft at BlockPos{x=511, y=275, z=511}
+[3012月2026 16:26:17.171] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] gather state=SUCCESS blocks=600 box=BoundingBox3i{minX=507, minY=270, minZ=507, maxX=516, maxY=275, maxZ=516}
+[3012月2026 16:26:17.246] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] assembled sub-level 4626000e-72ad-4c87-950f-57cb629e0a44 with 100 floaters, mass=1010.0000000000015
+[3012月2026 16:26:18.644] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] settled position=(512.0, 263.6324462890625, 512.0) velocity=(-1.277822514467175E-9, -6.965284824371338, -1.787234138461713E-9) mass=1010.0000000000015 floaters=100
+[3012月2026 16:26:19.593] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] benchmark started: 100 ticks; floaters=100 ship=4626000e-72ad-4c87-950f-57cb629e0a44
+[3012月2026 16:26:20.593] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] t=20 fluidLevel=10000 fluidChunk=10000 handle=4000 velObj=4000 velSub=0 wake=2000 impulse=2000
+[3012月2026 16:26:21.593] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] t=40 fluidLevel=20000 fluidChunk=20000 handle=8000 velObj=8000 velSub=0 wake=4000 impulse=4000
+[3012月2026 16:26:22.592] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] t=60 fluidLevel=30000 fluidChunk=30000 handle=12000 velObj=12000 velSub=0 wake=6000 impulse=6000
+[3012月2026 16:26:23.593] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] t=80 fluidLevel=40000 fluidChunk=40000 handle=16000 velObj=16000 velSub=0 wake=8000 impulse=8000
+[3012月2026 16:26:24.592] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] t=100 fluidLevel=50000 fluidChunk=50000 handle=20000 velObj=20000 velSub=0 wake=10000 impulse=10000
+[3012月2026 16:26:24.592] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] RESULT ticks=100 fluidLevel=50000 fluidChunk=50000 handle=20000 velObj=20000 velSub=0 wake=10000 impulse=10000 avgTickMs=5.9981
+[3012月2026 16:26:24.592] [Server thread/INFO] [com.hyeep.floaterbench.FloaterBenchHarness/]: [floater-bench] after-100ticks position=(512.0003051757812, 263.53289794921875, 511.9998474121094) velocity=(3.496931526569824E-7, 0.16876962780952454, 8.283636816486251E-7) mass=1010.0000000000015 floaters=100

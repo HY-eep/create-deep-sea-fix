@@ -1,0 +1,55 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mixins]]
+config = "create_deep_sea_fix.mixins.json"
+
+[[mods]]
+modId = "create_deep_sea_fix"
+version = "1.0.0"
+displayName = "Create Deep Seas Fix"
+authors = "HY-eep"
+description = '''Performance-only compatibility fix for Create Deep Seas 2.2.4. It replaces the Floatball/FloaterBlockEntity per-tick 200-block water scans, the 5-tick per-floater BFS cluster cache, the double cluster lookup in the physics tick, and the per-force vector/quaternion allocations with cluster-shared, TTL-cached equivalents. No blocks, items, recipes, commands or networking are added; game logic and force formulas are intentionally unchanged.'''
+
+[[dependencies.create_deep_sea_fix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.create_deep_sea_fix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.create_deep_sea_fix]]
+modId = "create_submarine"
+type = "required"
+versionRange = "[2.2.4,2.2.5)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_deep_sea_fix]]
+modId = "sable"
+type = "required"
+versionRange = "[1.2,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_deep_sea_fix]]
+modId = "create"
+type = "required"
+versionRange = "[0.5,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_deep_sea_fix]]
+modId = "aeronautics"
+type = "required"
+versionRange = "[1.1.3,)"
+ordering = "AFTER"
+side = "BOTH"
