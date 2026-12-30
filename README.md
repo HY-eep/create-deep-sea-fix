@@ -35,7 +35,7 @@ Minecraft 1.21.1 / NeoForge 21.1.249。
 - `PRESSURE_CHECK_INTERVAL = 20`
 - `MAX_WATER_SCAN = 200`
 - `FLOATER_LIFT`、`BALLAST_FORCE_MULTIPLIER` 与完整浮力公式
-- 压力爆炸判定、碰撞判定、`recordedForceVec` 的聚合方式（只优化了查找与分配）
+- 压力爆炸判定、碰撞判定、`recordedForceVec` 仍按集群汇总；修正了“master 自身没有受力时成员受力被丢弃”的旧条件
 - 方块 ID、行为、掉落、配方均未改动
 
 为了让修复在不改玩法常数的前提下生效，有两处物理计算变为**集群共享**：
